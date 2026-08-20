@@ -1,3 +1,5 @@
+> **New to this project?** Start here → [How This Project Works](HOW-IT-WORKS.md)
+
 # Production-Grade Enterprise Azure Landing Zone (IaC)
 
 **Version:** v1.0.0  
